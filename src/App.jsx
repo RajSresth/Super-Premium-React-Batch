@@ -13,7 +13,7 @@ const App = () => {
 };
 
 export default App;
- */
+ 
 
 // Rule no-6 No if else directly inside jsx
 
@@ -29,3 +29,4 @@ const App = () => {
 };
 
 export default App;
+*/
